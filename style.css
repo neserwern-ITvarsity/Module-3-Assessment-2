@@ -1,0 +1,289 @@
+/*==========HTML==========*/
+
+html{
+    height: 100%;
+}
+
+
+/*==========BODY==========*/
+
+body{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    }
+
+
+.body i{
+        float: left;
+        padding: 10px;
+        font-size: 6vw;
+        color: rgba(253, 253, 241,.7);        
+    }
+    
+.body-cat i{
+    float: left;
+    padding: 5px;
+    font-size: 6vw;
+    color: rgba(253, 253, 241,.7); 
+}
+
+.body-order i{
+        float: left;
+        padding: 5px;
+        font-size: 6vw;
+        color: rgba(253, 253, 241,.7);        
+    }
+    
+
+.body-home{
+    background-image:url('images/wallbackground.jpg');
+    background-position: center; /*property sets the starting position of a background image.*/
+    background-attachment: fixed;  /*property sets whether a background image's position is fixed within the viewport, or scrolls with its containing block*/
+    background-repeat: no-repeat;
+    background-size: cover;/*Resize the background image to cover the entire container, even if it has to stretch the image or cut a little bit off one of the edges*/  
+}
+
+.body-category{
+    background-image:url('images/pexels-backg.jpg');
+    background-position: center; 
+    background-attachment: fixed;  
+    background-repeat: no-repeat;
+    background-size: cover;  
+    margin-top: 100PX;
+}
+
+.body-starter{
+    background-image:url('images/pexels-backg2.jpg');
+    background-position: center; 
+    background-attachment: fixed; 
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: 100PX;
+}
+
+.body-thankyou{
+    background-image:url('images/thankyou.jpg');
+    background-position: center; 
+    background-attachment: fixed;  
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+
+
+
+
+
+/*==========HOME PAGE==========*/
+
+#home-logo-img{
+    display: block;
+    height: 35%;
+    width: 25%;
+    margin: auto;  
+    padding: 15px 10px 10px 10px; /* top right bottom left 12 3 6 9 */
+}
+
+
+
+
+/*==========MAIN CATEGORY==========*/
+
+
+a.main-box{
+    text-decoration: none;
+    background: rgba(253, 253, 241,.9);
+    width: 60%;
+    height: 40%;
+    display: block;
+    margin: auto;
+    margin-top: 20px;
+    padding: 10px 10px 10px 10px;
+    text-align: center;
+}
+
+.main-box p{
+    display: block;
+    text-align: center;
+    font-size:7vw;
+    color: #6d4334;
+    font-weight: bold;    
+}
+
+.main-category h1{
+    color:rgba(253, 253, 241,.9);
+    text-align: center;
+    font-size: 7vw;
+    padding-left: 2px;
+    padding-right: 2px;
+}
+
+
+/*==========FOOD CATEGORY==========*/
+
+  
+.food-category h2{
+    display: block;
+    text-align: center;
+    width: 90%;
+    font-size:5vw;
+    color: #6d4334;
+    font-weight: bold; 
+    padding-left: 30px;   
+}
+
+  /*=====FOOD-CATEGORY-ORDER=====*/
+
+
+.food-category-order{
+    text-decoration: none;
+    background: rgba(253, 253, 241,.7);
+    width: 70%;
+    height: 90%;
+    display: block;
+    margin: auto;
+    margin-top: 30px;
+    padding: 20px 10px 10px 10px;
+}
+
+.food-category-order img{
+    display: block;
+    width: 60%;
+    height: 35%;
+    margin-left: auto;
+    margin-right: auto;
+    border-color: #6d4334;
+    border-width: 20px;
+    border-style: solid;
+    padding: 5px;
+       
+  }
+
+.food-category-order h3{
+    display: block;
+    text-align: center;
+    font-size: 4vw;
+    color: #6d4334;
+    font-weight: bolder;
+    margin-top: 20px;  
+    text-transform: uppercase;
+ }
+ 
+.food-category-order p{
+    display: block;
+    text-align: center;
+    font-size: 3vw;
+    margin: 1px;
+    color: #6d4334;
+    font-weight:500px;       
+ }
+
+.food-category-order input[type=submit], input[type=reset] {
+    display: inline-block;
+    background-color: #6d4334;
+    padding: 50px;
+    border: none;
+    color: white;
+    padding: 2vw 2vw;
+    margin: 4px 2px;
+    cursor: pointer;
+    margin-left: auto;
+    margin-right: auto;
+    text-decoration: none;   
+  }
+
+
+  /*=====FOOD-CATEGORY-ORDER-EXTRA=====*/
+
+
+.food-category-order-extra{
+    display: block;
+    text-align: LEFT;
+    font-size: 3vw;
+    margin: 1px;
+    color: #6d4334;
+    font-weight:500px;
+ }
+
+.food-category-order-extra h4{
+    display: block;
+    text-align: center;
+    font-size: 4vw;
+    color: #6d4334;
+    font-weight: bolder;
+    margin-top: 20px; 
+    text-transform: uppercase;  
+ }
+
+.food-category-order-extra ul{
+    list-style-type: none;
+  }
+
+
+
+.food-category-order-extra textarea{
+    width: 100%;
+    height: 150px;
+    background: rgba(253, 253, 241,.7);
+    padding: 1px;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 2vw; 
+}
+
+
+input[type=checkbox]{
+    display: none;
+}
+
+input[type=checkbox] + label:before {
+    font-family: fontAwesome;
+    display: inline-block;
+    content: "\f111";
+    letter-spacing: 10px;
+    font-size: 3vw;
+}
+
+input[type=checkbox]:checked + label:before{
+    content: "\f058";
+    font-size: 3vw;
+}
+
+/*=====FOOD BOX=====*/
+
+
+a.food-box{
+    text-decoration: none;
+    background: rgba(253, 253, 241,.7);
+    width: 65%;
+    display: block;
+    margin: auto;
+    margin-top: 30px;
+    padding: 20px 10px 10px 10px;
+}
+
+
+.food-box p{
+    display: block;
+    text-align: center;
+    padding-left: 20px;
+    width: 90%;
+    font-size:3vw;
+    color: #6d4334;
+    font-weight: bold;  
+   
+}
+
+.food-box i{
+    float: right;
+    padding:4px 5px 0px 5px;
+    color: #6d4334;
+    font-size: 3vw;
+}
+
+
+
+
